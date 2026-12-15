@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T12:03:49Z",
+ "generated_at": "2026-12-15T13:30:40Z",
  "totals": {
-  "done": 118,
+  "done": 119,
   "total": 650
  },
  "by_character": {
@@ -30,7 +30,7 @@
    "total": 80
   },
   "nyssa": {
-   "done": 6,
+   "done": 7,
    "total": 80
   },
   "melody": {
@@ -38,8 +38,8 @@
    "total": 80
   },
   "artiku": {
-   "done": 1,
-   "total": 10
+   "done": 0,
+   "total": 0
   }
  },
  "by_type": {
@@ -60,7 +60,7 @@
    "total": 80
   },
   "Christmas": {
-   "done": 35,
+   "done": 36,
    "total": 80
   },
   "Workshop": {
@@ -108,7 +108,7 @@
   {
    "id": "nyssa",
    "name": "Nyssa",
-   "done": 6,
+   "done": 7,
    "total": 80
   },
   {
@@ -120,8 +120,8 @@
   {
    "id": "artiku",
    "name": "Artiku",
-   "done": 1,
-   "total": 10
+   "done": 0,
+   "total": 0
   }
  ]
 }
