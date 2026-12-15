@@ -1,0 +1,127 @@
+{
+ "generated_at": "2026-12-15T12:03:49Z",
+ "totals": {
+  "done": 118,
+  "total": 650
+ },
+ "by_character": {
+  "aeon": {
+   "done": 7,
+   "total": 80
+  },
+  "liria": {
+   "done": 42,
+   "total": 80
+  },
+  "althea": {
+   "done": 23,
+   "total": 80
+  },
+  "elara": {
+   "done": 11,
+   "total": 80
+  },
+  "celeste": {
+   "done": 11,
+   "total": 80
+  },
+  "valeria": {
+   "done": 11,
+   "total": 80
+  },
+  "nyssa": {
+   "done": 6,
+   "total": 80
+  },
+  "melody": {
+   "done": 6,
+   "total": 80
+  },
+  "artiku": {
+   "done": 1,
+   "total": 10
+  }
+ },
+ "by_type": {
+  "Normal": {
+   "done": 3,
+   "total": 120
+  },
+  "Pin-up": {
+   "done": 60,
+   "total": 240
+  },
+  "Lingerie": {
+   "done": 15,
+   "total": 120
+  },
+  "Stories": {
+   "done": 4,
+   "total": 80
+  },
+  "Christmas": {
+   "done": 35,
+   "total": 80
+  },
+  "Workshop": {
+   "done": 1,
+   "total": 10
+  }
+ },
+ "characters": [
+  {
+   "id": "aeon",
+   "name": "Aeon",
+   "done": 7,
+   "total": 80
+  },
+  {
+   "id": "liria",
+   "name": "Liria",
+   "done": 42,
+   "total": 80
+  },
+  {
+   "id": "althea",
+   "name": "Althea",
+   "done": 23,
+   "total": 80
+  },
+  {
+   "id": "elara",
+   "name": "Elara",
+   "done": 11,
+   "total": 80
+  },
+  {
+   "id": "celeste",
+   "name": "Celeste",
+   "done": 11,
+   "total": 80
+  },
+  {
+   "id": "valeria",
+   "name": "Valeria",
+   "done": 11,
+   "total": 80
+  },
+  {
+   "id": "nyssa",
+   "name": "Nyssa",
+   "done": 6,
+   "total": 80
+  },
+  {
+   "id": "melody",
+   "name": "Melody",
+   "done": 6,
+   "total": 80
+  },
+  {
+   "id": "artiku",
+   "name": "Artiku",
+   "done": 1,
+   "total": 10
+  }
+ ]
+}
